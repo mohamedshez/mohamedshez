@@ -9,23 +9,23 @@ I’m Mohamed Shez, a **Senior Full-Stack Engineer** in the United Kingdom with 
 
 ## What I do
 
-**Product interfaces.** I build responsive web apps with TypeScript, React and Next.js, and native Android apps with Kotlin.
+**Product interfaces.** I build responsive web apps with TypeScript, React and Next.js, native Android apps with Kotlin and Apple apps with Swift.
 
-**Services and data.** I connect those interfaces to APIs and data pipelines using Node.js, Java with Spring Boot, Python and Snowflake.
+**Services and data.** I connect those interfaces to APIs and data pipelines using Node.js, Java with Spring Boot, C++, Python, Go and Snowflake.
 
-**Delivery.** I take changes from first idea to production with automated tests, Docker, AWS, Vercel and CI/CD.
+**Delivery.** I take changes from first idea to production with automated tests, using Docker, Kubernetes, AWS, Vercel and CI/CD.
 
 ## Selected work
 
 | Project | What it does | Built with |
 | --- | --- | --- |
 | [**WorldOSView**](https://github.com/mohamedshez/worldosview) · [live](https://osint.shez.app) | Map-first platform for exploring open-source intelligence, installable as an app | TypeScript, Next.js |
-| [**MotoPack**](https://github.com/mohamedshez/MotoPack) | Group riding for motorcyclists, with a live rider radar, push-to-talk voice and an offline mode | Kotlin, Android |
+| [**MotoPack**](https://github.com/mohamedshez/MotoPack) | Group riding for motorcyclists, with a live rider radar, push-to-talk voice and an offline mode | Kotlin, Android | iOS, Apple |
 | [**DeskMood**](https://github.com/mohamedshez/deskmood) | One look for your whole desktop on macOS, Windows and Ubuntu | TypeScript |
 | [**RTFMT**](https://github.com/mohamedshez/rtfmt) · [live](https://rtfmt.shez.app) | Real-time flood monitoring using Environment Agency station data | JavaScript |
 
 ## Beyond the code
 
-I enjoy PC building, gaming and classic motorcycles. I also run PC game servers, and I’m a dad of two.
+I enjoy PC building, gaming and passion for classic motorcycles. I also run PC game servers, and I’m a dad of two girls.
 
 The full project list and my CV are at **[www.shez.app](https://www.shez.app)**.
