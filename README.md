@@ -1,4 +1,4 @@
-<img width="1045" height="210" alt="image" src="https://github.com/user-attachments/assets/163a49ab-f81f-45de-873c-63a10f761c5d" />![Mohamed Shez, Senior Full-Stack Engineer, www.shez.app](assets/banner.png)
+![Mohamed Shez, Senior Full-Stack Engineer, www.shez.app](assets/banner.png)
 
 [![Portfolio: www.shez.app](assets/portfolio.svg)](https://www.shez.app)
 [![LinkedIn: mohamedshez](assets/linkedin.svg)](https://www.linkedin.com/in/mohamedshez/)
