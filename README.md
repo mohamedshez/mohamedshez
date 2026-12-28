@@ -1,8 +1,8 @@
-![Mohamed Shez, Senior Full-Stack Engineer, www.shez.app](assets/banner.png)
+<img width="1045" height="210" alt="image" src="https://github.com/user-attachments/assets/163a49ab-f81f-45de-873c-63a10f761c5d" />![Mohamed Shez, Senior Full-Stack Engineer, www.shez.app](assets/banner.png)
 
 [![Portfolio: www.shez.app](assets/portfolio.svg)](https://www.shez.app)
 [![LinkedIn: mohamedshez](assets/linkedin.svg)](https://www.linkedin.com/in/mohamedshez/)
-[![Stack Overflow: shaze](assets/stackoverflow.svg)](https://stackoverflow.com/users/6725458/shaze)
+[![Stack Overflow: shez](assets/stackoverflow.svg)](https://stackoverflow.com/users/shez)
 [![Status: my live apps](assets/status.svg)](https://status.shez.app)
 
 I’m Mohamed Shez, a **Senior Full-Stack Engineer** in the United Kingdom with 13 years of experience. I build web applications, Android experiences and data tools, and I care about how software works, how it feels to use and how it holds up after launch.
